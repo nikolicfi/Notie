@@ -8,7 +8,6 @@
 
 Click **✏️ Notie**, type, and your text is saved automatically — as a plain `.txt` file you can open with any app.
 
-![macOS 27+](https://img.shields.io/badge/macOS-27%2B-1d1d1f?style=flat-square&logo=apple&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![SwiftUI + AppKit](https://img.shields.io/badge/SwiftUI%20%2B%20AppKit-f5a623?style=flat-square)
 

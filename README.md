@@ -10,14 +10,8 @@ Click **✏️ Notie**, type, and your text is saved automatically — as a plai
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![SwiftUI + AppKit](https://img.shields.io/badge/SwiftUI%20%2B%20AppKit-f5a623?style=flat-square)
-
 </div>
 
-<br />
-
-<p align="center">
-  <img src="docs/installer.png" alt="The Notie installer window: drag Notie into Applications" width="100%" />
-</p>
 
 ## Why I built it
 

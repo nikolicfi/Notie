@@ -19,20 +19,17 @@ I wanted a place to jot something down without opening an app, a window or a Doc
 
 ## Download
 
-Get **Notie-1.0.8.dmg** from the [latest release](https://github.com/nikolicfi/Notie/releases/latest), then:
+Get **Notie.dmg** from the [latest release](https://github.com/nikolicfi/Notie/releases/latest), then:
 
-1. Open the `.dmg` and drag **Notie** into **Applications**.
-2. Right-click **Notie** in Applications and choose **Open**. The app isn't notarized, so this is only needed the first time.
-3. If macOS says it's "damaged", run this once in Terminal and open it again:
+1. Open **Notie.dmg** and drag **Notie** into **Applications**.
+2. Open Notie from Applications. macOS will block it the first time. Click **Done**.
+3. Go to **System Settings → Privacy & Security**.
+4. Scroll down to the message about "Notie" being blocked and click **Open Anyway**.
+5. Enter your password and confirm.
+6. Click **✏️ Notie** in the menu bar and start typing.
+7. Allow access to your Documents folder when macOS asks — that's where the note is kept.
 
-   ```sh
-   xattr -cr /Applications/Notie.app
-   ```
-
-4. Click **✏️ Notie** in the menu bar and start typing.
-5. Allow access to your Documents folder when macOS asks — that's where the note is kept.
-
-Requires **macOS 27+**. The app isn't notarized, so steps 2–3 are only needed once.
+Requires **macOS 27+**. The app isn't notarized, so steps 2–5 are only needed once.
 
 ## Shortcuts
 
